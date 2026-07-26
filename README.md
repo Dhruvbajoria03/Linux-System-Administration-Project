@@ -42,6 +42,4 @@ chmod +x daily_report.sh
 - GREP
 - TAR
 
-## Author
 
-Dhruv Bajoria
