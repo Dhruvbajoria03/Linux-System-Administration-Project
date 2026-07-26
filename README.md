@@ -1,11 +1,15 @@
-# Linux-System-Administration-Project
-This project demonstrates practical Linux System Administration on Ubuntu. It covers user and permission management, file system navigation, text processing with AWK, SED, and GREP, TAR backup and restore, Apache installation, shell scripting, and task automation using Cron.
-
 # Linux System Administration Project
 
 ## Overview
 
-This project demonstrates common Linux system administration tasks performed on Ubuntu.
+## Project Overview
+
+This project demonstrates the practical implementation of core Linux System Administration concepts using Ubuntu Linux. It simulates the responsibilities of a junior Linux System Administrator by performing a series of real-world administrative tasks commonly required during the initial setup and maintenance of a Linux server.
+
+The project covers user and group management, file system navigation, file and directory permissions, text processing with standard Linux utilities (AWK, SED, and GREP), archive creation and restoration using TAR, Apache web server installation and service management, Bash shell scripting, and task automation using Cron. A custom shell script was developed to generate a daily system report containing system information, resource usage, active processes, and user activity, demonstrating practical automation techniques.
+
+The objective of this project is to strengthen Linux command-line proficiency, system administration fundamentals, and scripting skills while following industry-standard practices for server management and automation. It serves as a hands-on demonstration of essential Linux administration skills applicable to real-world environments.
+
 
 ## Tasks Completed
 
